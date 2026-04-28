@@ -1,0 +1,64 @@
+:root {
+  color: #f7f1dd;
+  background:
+    radial-gradient(circle at top, rgba(242, 194, 97, 0.16), transparent 28%),
+    linear-gradient(180deg, #24311c 0%, #10170f 100%);
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.game-panel {
+  width: min(100%, 1080px);
+  display: grid;
+  gap: 14px;
+}
+
+.hud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.hud__pill {
+  padding: 10px 14px;
+  border: 1px solid rgba(247, 241, 221, 0.16);
+  border-radius: 999px;
+  background: rgba(16, 23, 15, 0.72);
+  backdrop-filter: blur(8px);
+  letter-spacing: 0.02em;
+}
+
+.game-root {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border: 2px solid rgba(247, 241, 221, 0.18);
+  border-radius: 24px;
+  overflow: hidden;
+  background: #162015;
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.35);
+}
+
+.game-root canvas {
+  display: block;
+}

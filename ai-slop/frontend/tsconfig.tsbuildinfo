@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/game/BootScene.ts","./src/game/GameScene.ts","./src/game/createGame.ts","./src/game/types.ts","./src/game/net/GameSocket.ts","../shared/map.json"],"version":"5.9.3"}
