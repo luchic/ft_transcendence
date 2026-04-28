@@ -1,0 +1,14 @@
+{
+  "name": "Village Field",
+  "backgroundImage": "/assets/vilage-example.png",
+  "worldWidth": 1200,
+  "worldHeight": 1311,
+  "spawn": {
+    "x": 600,
+    "y": 655
+  },
+  "player": {
+    "radius": 18,
+    "speed": 220
+  }
+}
